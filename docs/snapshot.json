@@ -14847,7 +14847,1873 @@
                 "status": "not_tested",
                 "detail": "仅在无人值守源站可达时核验"
               }
-            ]
+            ],
+            "sector_flow_trends": {
+              "primary": [
+                {
+                  "date": "2026-11-25",
+                  "industry": "食品饮料",
+                  "net_inflow_yi": 5.71,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-25",
+                  "source_sha256": "2048d20bd44adeb3190bef165440a657fdc97d98d6917f3fd0f7287e40c4ff29"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "商贸零售",
+                  "net_inflow_yi": 5.03,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-25",
+                  "source_sha256": "2048d20bd44adeb3190bef165440a657fdc97d98d6917f3fd0f7287e40c4ff29"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "医药生物",
+                  "net_inflow_yi": 4.27,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-25",
+                  "source_sha256": "2048d20bd44adeb3190bef165440a657fdc97d98d6917f3fd0f7287e40c4ff29"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "轻工制造",
+                  "net_inflow_yi": 4.13,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-25",
+                  "source_sha256": "2048d20bd44adeb3190bef165440a657fdc97d98d6917f3fd0f7287e40c4ff29"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "美容护理",
+                  "net_inflow_yi": 3.64,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-25",
+                  "source_sha256": "2048d20bd44adeb3190bef165440a657fdc97d98d6917f3fd0f7287e40c4ff29"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "纺织服饰",
+                  "net_inflow_yi": 1.19,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-25",
+                  "source_sha256": "2048d20bd44adeb3190bef165440a657fdc97d98d6917f3fd0f7287e40c4ff29"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "社会服务",
+                  "net_inflow_yi": 0.7857,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-25",
+                  "source_sha256": "2048d20bd44adeb3190bef165440a657fdc97d98d6917f3fd0f7287e40c4ff29"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "石油石化",
+                  "net_inflow_yi": 0.2624,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-25",
+                  "source_sha256": "2048d20bd44adeb3190bef165440a657fdc97d98d6917f3fd0f7287e40c4ff29"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "电子",
+                  "net_inflow_yi": -206.76,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-25",
+                  "source_sha256": "2048d20bd44adeb3190bef165440a657fdc97d98d6917f3fd0f7287e40c4ff29"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "电力设备",
+                  "net_inflow_yi": -48.86,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-25",
+                  "source_sha256": "2048d20bd44adeb3190bef165440a657fdc97d98d6917f3fd0f7287e40c4ff29"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "机械设备",
+                  "net_inflow_yi": -42.21,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-25",
+                  "source_sha256": "2048d20bd44adeb3190bef165440a657fdc97d98d6917f3fd0f7287e40c4ff29"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "通信",
+                  "net_inflow_yi": -29.81,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-25",
+                  "source_sha256": "2048d20bd44adeb3190bef165440a657fdc97d98d6917f3fd0f7287e40c4ff29"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "有色金属",
+                  "net_inflow_yi": -28.91,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-25",
+                  "source_sha256": "2048d20bd44adeb3190bef165440a657fdc97d98d6917f3fd0f7287e40c4ff29"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "计算机",
+                  "net_inflow_yi": -26.13,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-25",
+                  "source_sha256": "2048d20bd44adeb3190bef165440a657fdc97d98d6917f3fd0f7287e40c4ff29"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "基础化工",
+                  "net_inflow_yi": -22.71,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-25",
+                  "source_sha256": "2048d20bd44adeb3190bef165440a657fdc97d98d6917f3fd0f7287e40c4ff29"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "传媒",
+                  "net_inflow_yi": -16.16,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-25",
+                  "source_sha256": "2048d20bd44adeb3190bef165440a657fdc97d98d6917f3fd0f7287e40c4ff29"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "通信",
+                  "net_inflow_yi": 42.21,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-26",
+                  "source_sha256": "80c2f66f6b3b68495c357c0a05be30c46473790a0e94bc1d3613aff50d63c032"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "有色金属",
+                  "net_inflow_yi": 18.44,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-26",
+                  "source_sha256": "80c2f66f6b3b68495c357c0a05be30c46473790a0e94bc1d3613aff50d63c032"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "电子",
+                  "net_inflow_yi": 15.9,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-26",
+                  "source_sha256": "80c2f66f6b3b68495c357c0a05be30c46473790a0e94bc1d3613aff50d63c032"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "建筑装饰",
+                  "net_inflow_yi": 4.56,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-26",
+                  "source_sha256": "80c2f66f6b3b68495c357c0a05be30c46473790a0e94bc1d3613aff50d63c032"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "农林牧渔",
+                  "net_inflow_yi": 4.36,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-26",
+                  "source_sha256": "80c2f66f6b3b68495c357c0a05be30c46473790a0e94bc1d3613aff50d63c032"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "食品饮料",
+                  "net_inflow_yi": 3.92,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-26",
+                  "source_sha256": "80c2f66f6b3b68495c357c0a05be30c46473790a0e94bc1d3613aff50d63c032"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "机械设备",
+                  "net_inflow_yi": 2.99,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-26",
+                  "source_sha256": "80c2f66f6b3b68495c357c0a05be30c46473790a0e94bc1d3613aff50d63c032"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "石油石化",
+                  "net_inflow_yi": 2.69,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-26",
+                  "source_sha256": "80c2f66f6b3b68495c357c0a05be30c46473790a0e94bc1d3613aff50d63c032"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "电力设备",
+                  "net_inflow_yi": -22.92,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-26",
+                  "source_sha256": "80c2f66f6b3b68495c357c0a05be30c46473790a0e94bc1d3613aff50d63c032"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "医药生物",
+                  "net_inflow_yi": -14.71,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-26",
+                  "source_sha256": "80c2f66f6b3b68495c357c0a05be30c46473790a0e94bc1d3613aff50d63c032"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "传媒",
+                  "net_inflow_yi": -10.16,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-26",
+                  "source_sha256": "80c2f66f6b3b68495c357c0a05be30c46473790a0e94bc1d3613aff50d63c032"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "非银金融",
+                  "net_inflow_yi": -8.67,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-26",
+                  "source_sha256": "80c2f66f6b3b68495c357c0a05be30c46473790a0e94bc1d3613aff50d63c032"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "家用电器",
+                  "net_inflow_yi": -8.08,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-26",
+                  "source_sha256": "80c2f66f6b3b68495c357c0a05be30c46473790a0e94bc1d3613aff50d63c032"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "汽车",
+                  "net_inflow_yi": -4.99,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-26",
+                  "source_sha256": "80c2f66f6b3b68495c357c0a05be30c46473790a0e94bc1d3613aff50d63c032"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "交通运输",
+                  "net_inflow_yi": -4.68,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-26",
+                  "source_sha256": "80c2f66f6b3b68495c357c0a05be30c46473790a0e94bc1d3613aff50d63c032"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "计算机",
+                  "net_inflow_yi": -4.54,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-26",
+                  "source_sha256": "80c2f66f6b3b68495c357c0a05be30c46473790a0e94bc1d3613aff50d63c032"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "电子",
+                  "net_inflow_yi": 456.3,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-27",
+                  "source_sha256": "f145532d3ac62e02e2da82c8dc559aa79cc18fe1b6b794f880a194301eab9e7f"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "通信",
+                  "net_inflow_yi": 159.98,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-27",
+                  "source_sha256": "f145532d3ac62e02e2da82c8dc559aa79cc18fe1b6b794f880a194301eab9e7f"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "计算机",
+                  "net_inflow_yi": 122.14,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-27",
+                  "source_sha256": "f145532d3ac62e02e2da82c8dc559aa79cc18fe1b6b794f880a194301eab9e7f"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "机械设备",
+                  "net_inflow_yi": 89.56,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-27",
+                  "source_sha256": "f145532d3ac62e02e2da82c8dc559aa79cc18fe1b6b794f880a194301eab9e7f"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "有色金属",
+                  "net_inflow_yi": 61.08,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-27",
+                  "source_sha256": "f145532d3ac62e02e2da82c8dc559aa79cc18fe1b6b794f880a194301eab9e7f"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "电力设备",
+                  "net_inflow_yi": 42.01,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-27",
+                  "source_sha256": "f145532d3ac62e02e2da82c8dc559aa79cc18fe1b6b794f880a194301eab9e7f"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "非银金融",
+                  "net_inflow_yi": 36.33,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-27",
+                  "source_sha256": "f145532d3ac62e02e2da82c8dc559aa79cc18fe1b6b794f880a194301eab9e7f"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "汽车",
+                  "net_inflow_yi": 31.58,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-27",
+                  "source_sha256": "f145532d3ac62e02e2da82c8dc559aa79cc18fe1b6b794f880a194301eab9e7f"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "银行",
+                  "net_inflow_yi": -35.67,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-27",
+                  "source_sha256": "f145532d3ac62e02e2da82c8dc559aa79cc18fe1b6b794f880a194301eab9e7f"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "农林牧渔",
+                  "net_inflow_yi": -13.19,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-27",
+                  "source_sha256": "f145532d3ac62e02e2da82c8dc559aa79cc18fe1b6b794f880a194301eab9e7f"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "食品饮料",
+                  "net_inflow_yi": -5.26,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-27",
+                  "source_sha256": "f145532d3ac62e02e2da82c8dc559aa79cc18fe1b6b794f880a194301eab9e7f"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "煤炭",
+                  "net_inflow_yi": -4.61,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-27",
+                  "source_sha256": "f145532d3ac62e02e2da82c8dc559aa79cc18fe1b6b794f880a194301eab9e7f"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "交通运输",
+                  "net_inflow_yi": -1.43,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-27",
+                  "source_sha256": "f145532d3ac62e02e2da82c8dc559aa79cc18fe1b6b794f880a194301eab9e7f"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "石油石化",
+                  "net_inflow_yi": -1.19,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-27",
+                  "source_sha256": "f145532d3ac62e02e2da82c8dc559aa79cc18fe1b6b794f880a194301eab9e7f"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "轻工制造",
+                  "net_inflow_yi": 0.2234,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-27",
+                  "source_sha256": "f145532d3ac62e02e2da82c8dc559aa79cc18fe1b6b794f880a194301eab9e7f"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "家用电器",
+                  "net_inflow_yi": 0.7946,
+                  "provider": "大波浪数据",
+                  "source_url": "https://www.yyqyx.com/moneyflow/2026-11-27",
+                  "source_sha256": "f145532d3ac62e02e2da82c8dc559aa79cc18fe1b6b794f880a194301eab9e7f"
+                }
+              ],
+              "secondary": [
+                {
+                  "date": "2026-11-25",
+                  "industry": "半导体",
+                  "code": "BK1036",
+                  "net_inflow_yi": -126.22202624,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1036.html",
+                  "source_sha256": "489ced86776c75a2c4cbd2e33435e5220f647c328591cc31efde61289329eb70",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1036&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "半导体",
+                  "code": "BK1036",
+                  "net_inflow_yi": -25.6685312,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1036.html",
+                  "source_sha256": "489ced86776c75a2c4cbd2e33435e5220f647c328591cc31efde61289329eb70",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1036&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "半导体",
+                  "code": "BK1036",
+                  "net_inflow_yi": 238.24181504,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1036.html",
+                  "source_sha256": "489ced86776c75a2c4cbd2e33435e5220f647c328591cc31efde61289329eb70",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1036&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "通信设备",
+                  "code": "BK0448",
+                  "net_inflow_yi": -24.4395136,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0448.html",
+                  "source_sha256": "9dcde2aa152a336b0a985ec8eb7f826bcb8d9e540d2d9bb8e15aad8116e60359",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0448&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "通信设备",
+                  "code": "BK0448",
+                  "net_inflow_yi": 37.75745024,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0448.html",
+                  "source_sha256": "9dcde2aa152a336b0a985ec8eb7f826bcb8d9e540d2d9bb8e15aad8116e60359",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0448&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "通信设备",
+                  "code": "BK0448",
+                  "net_inflow_yi": 161.64270848,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0448.html",
+                  "source_sha256": "9dcde2aa152a336b0a985ec8eb7f826bcb8d9e540d2d9bb8e15aad8116e60359",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0448&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "元件",
+                  "code": "BK0459",
+                  "net_inflow_yi": -40.29763584,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0459.html",
+                  "source_sha256": "cb2a8ee77a1be67f92a3d5c837a6f7aab8464c14bcfd0cd258965b62c7ca2be0",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0459&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "元件",
+                  "code": "BK0459",
+                  "net_inflow_yi": 45.27079936,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0459.html",
+                  "source_sha256": "cb2a8ee77a1be67f92a3d5c837a6f7aab8464c14bcfd0cd258965b62c7ca2be0",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0459&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "元件",
+                  "code": "BK0459",
+                  "net_inflow_yi": 129.2719616,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0459.html",
+                  "source_sha256": "cb2a8ee77a1be67f92a3d5c837a6f7aab8464c14bcfd0cd258965b62c7ca2be0",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0459&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "IT服务Ⅱ",
+                  "code": "BK1238",
+                  "net_inflow_yi": -11.8364976,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1238.html",
+                  "source_sha256": "be72aa27af9ffc4044df27d968051c354814cfd454eb0c76c9b218a74b2cde83",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1238&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "IT服务Ⅱ",
+                  "code": "BK1238",
+                  "net_inflow_yi": -1.3100312,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1238.html",
+                  "source_sha256": "be72aa27af9ffc4044df27d968051c354814cfd454eb0c76c9b218a74b2cde83",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1238&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "IT服务Ⅱ",
+                  "code": "BK1238",
+                  "net_inflow_yi": 67.7575872,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1238.html",
+                  "source_sha256": "be72aa27af9ffc4044df27d968051c354814cfd454eb0c76c9b218a74b2cde83",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1238&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "消费电子",
+                  "code": "BK1037",
+                  "net_inflow_yi": -17.41489296,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1037.html",
+                  "source_sha256": "98be67effcdefd2a9f95a6605a8e8fedf2d52ef6ce9fe897bb276ef786887a7b",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1037&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "消费电子",
+                  "code": "BK1037",
+                  "net_inflow_yi": 6.054136,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1037.html",
+                  "source_sha256": "98be67effcdefd2a9f95a6605a8e8fedf2d52ef6ce9fe897bb276ef786887a7b",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1037&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "消费电子",
+                  "code": "BK1037",
+                  "net_inflow_yi": 52.83256576,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1037.html",
+                  "source_sha256": "98be67effcdefd2a9f95a6605a8e8fedf2d52ef6ce9fe897bb276ef786887a7b",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1037&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "软件开发",
+                  "code": "BK0737",
+                  "net_inflow_yi": -8.16897616,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0737.html",
+                  "source_sha256": "03a9133f7e2a9eca356474f62e40e0e7ef58ed41d89408268d5547063ceee859",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0737&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "软件开发",
+                  "code": "BK0737",
+                  "net_inflow_yi": -7.431704,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0737.html",
+                  "source_sha256": "03a9133f7e2a9eca356474f62e40e0e7ef58ed41d89408268d5547063ceee859",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0737&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "软件开发",
+                  "code": "BK0737",
+                  "net_inflow_yi": 36.17166544,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0737.html",
+                  "source_sha256": "03a9133f7e2a9eca356474f62e40e0e7ef58ed41d89408268d5547063ceee859",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0737&klt=101&lmt=10&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "自动化设备",
+                  "code": "BK1237",
+                  "net_inflow_yi": -12.473972,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1237.html",
+                  "source_sha256": "3adadd07d9a446e7bbfc85d017486cb4e49afeb38bf64e705efc301db42fb0c5",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1237&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "自动化设备",
+                  "code": "BK1237",
+                  "net_inflow_yi": -1.93543536,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1237.html",
+                  "source_sha256": "3adadd07d9a446e7bbfc85d017486cb4e49afeb38bf64e705efc301db42fb0c5",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1237&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "自动化设备",
+                  "code": "BK1237",
+                  "net_inflow_yi": 38.86667264,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1237.html",
+                  "source_sha256": "3adadd07d9a446e7bbfc85d017486cb4e49afeb38bf64e705efc301db42fb0c5",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1237&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "电机Ⅱ",
+                  "code": "BK1030",
+                  "net_inflow_yi": 0.11259392,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1030.html",
+                  "source_sha256": "142d32cbd71987a05c179bcb136aec9a065a80f8fc23a4555eb5656d8273a5ed",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1030&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "电机Ⅱ",
+                  "code": "BK1030",
+                  "net_inflow_yi": -1.57495305,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1030.html",
+                  "source_sha256": "142d32cbd71987a05c179bcb136aec9a065a80f8fc23a4555eb5656d8273a5ed",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1030&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "电机Ⅱ",
+                  "code": "BK1030",
+                  "net_inflow_yi": 2.05242032,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1030.html",
+                  "source_sha256": "142d32cbd71987a05c179bcb136aec9a065a80f8fc23a4555eb5656d8273a5ed",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1030&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "计算机设备",
+                  "code": "BK0735",
+                  "net_inflow_yi": -7.73252272,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0735.html",
+                  "source_sha256": "86944c94876b350d6f071f59e726aa9ff01b4b95efcf07cc9914ea5391d87a63",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0735&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "计算机设备",
+                  "code": "BK0735",
+                  "net_inflow_yi": 2.45928208,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0735.html",
+                  "source_sha256": "86944c94876b350d6f071f59e726aa9ff01b4b95efcf07cc9914ea5391d87a63",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0735&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "计算机设备",
+                  "code": "BK0735",
+                  "net_inflow_yi": 22.07544016,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0735.html",
+                  "source_sha256": "86944c94876b350d6f071f59e726aa9ff01b4b95efcf07cc9914ea5391d87a63",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0735&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "光学光电子",
+                  "code": "BK1038",
+                  "net_inflow_yi": -7.8825504,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1038.html",
+                  "source_sha256": "42fa4c176f2b626ce5e3b29f257556922d553baefb72b443247e2255c602d076",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1038&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "光学光电子",
+                  "code": "BK1038",
+                  "net_inflow_yi": -1.93153376,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1038.html",
+                  "source_sha256": "42fa4c176f2b626ce5e3b29f257556922d553baefb72b443247e2255c602d076",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1038&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "光学光电子",
+                  "code": "BK1038",
+                  "net_inflow_yi": 20.28195328,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1038.html",
+                  "source_sha256": "42fa4c176f2b626ce5e3b29f257556922d553baefb72b443247e2255c602d076",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1038&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "电子化学品Ⅱ",
+                  "code": "BK1039",
+                  "net_inflow_yi": -13.11798928,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1039.html",
+                  "source_sha256": "cfc0bbaa56b078e5173783ad6abd9418790ec8139c0687d2daaf9c5e1c675069",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1039&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "电子化学品Ⅱ",
+                  "code": "BK1039",
+                  "net_inflow_yi": -6.02852128,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1039.html",
+                  "source_sha256": "cfc0bbaa56b078e5173783ad6abd9418790ec8139c0687d2daaf9c5e1c675069",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1039&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "电子化学品Ⅱ",
+                  "code": "BK1039",
+                  "net_inflow_yi": 11.41647136,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1039.html",
+                  "source_sha256": "cfc0bbaa56b078e5173783ad6abd9418790ec8139c0687d2daaf9c5e1c675069",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1039&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "通信服务",
+                  "code": "BK0736",
+                  "net_inflow_yi": -4.36977488,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0736.html",
+                  "source_sha256": "7ae74b7d219ad3bf911c7ffdd91bc2f9dee5a8b2548eaa8fa5e5ffb32586f630",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0736&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "通信服务",
+                  "code": "BK0736",
+                  "net_inflow_yi": 4.45909424,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0736.html",
+                  "source_sha256": "7ae74b7d219ad3bf911c7ffdd91bc2f9dee5a8b2548eaa8fa5e5ffb32586f630",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0736&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "通信服务",
+                  "code": "BK0736",
+                  "net_inflow_yi": 1.19928992,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0736.html",
+                  "source_sha256": "7ae74b7d219ad3bf911c7ffdd91bc2f9dee5a8b2548eaa8fa5e5ffb32586f630",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0736&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "证券Ⅱ",
+                  "code": "BK0473",
+                  "net_inflow_yi": -13.0696552,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0473.html",
+                  "source_sha256": "008c8d7f75184f85b2be5702911d2402f74f7aa6539592315330d55347149867",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0473&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "证券Ⅱ",
+                  "code": "BK0473",
+                  "net_inflow_yi": -9.44257088,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0473.html",
+                  "source_sha256": "008c8d7f75184f85b2be5702911d2402f74f7aa6539592315330d55347149867",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0473&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "证券Ⅱ",
+                  "code": "BK0473",
+                  "net_inflow_yi": 33.98745856,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0473.html",
+                  "source_sha256": "008c8d7f75184f85b2be5702911d2402f74f7aa6539592315330d55347149867",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0473&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "电池",
+                  "code": "BK1033",
+                  "net_inflow_yi": -28.31448464,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1033.html",
+                  "source_sha256": "5793d2da3182927d83459e614bc3619cb8993a4b60ca9bfff4b74d205b0b35e4",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1033&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "电池",
+                  "code": "BK1033",
+                  "net_inflow_yi": -17.06213872,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1033.html",
+                  "source_sha256": "5793d2da3182927d83459e614bc3619cb8993a4b60ca9bfff4b74d205b0b35e4",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1033&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "电池",
+                  "code": "BK1033",
+                  "net_inflow_yi": 16.37444608,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1033.html",
+                  "source_sha256": "5793d2da3182927d83459e614bc3619cb8993a4b60ca9bfff4b74d205b0b35e4",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1033&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "汽车零部件",
+                  "code": "BK0481",
+                  "net_inflow_yi": -10.42400192,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0481.html",
+                  "source_sha256": "615d0fcefea0a613b2e41118dce5ec114efcab294aa3cb9c5a86739bc40bd8df",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0481&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "汽车零部件",
+                  "code": "BK0481",
+                  "net_inflow_yi": -1.20339408,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0481.html",
+                  "source_sha256": "615d0fcefea0a613b2e41118dce5ec114efcab294aa3cb9c5a86739bc40bd8df",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0481&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "汽车零部件",
+                  "code": "BK0481",
+                  "net_inflow_yi": 28.73323008,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0481.html",
+                  "source_sha256": "615d0fcefea0a613b2e41118dce5ec114efcab294aa3cb9c5a86739bc40bd8df",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0481&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "航空装备Ⅱ",
+                  "code": "BK1231",
+                  "net_inflow_yi": -0.60219504,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1231.html",
+                  "source_sha256": "8d2329fe42eb52189e175520890a945a00bdb5f423f88fdf0b913904a67c6340",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1231&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "航空装备Ⅱ",
+                  "code": "BK1231",
+                  "net_inflow_yi": -3.90336832,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1231.html",
+                  "source_sha256": "8d2329fe42eb52189e175520890a945a00bdb5f423f88fdf0b913904a67c6340",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1231&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "航空装备Ⅱ",
+                  "code": "BK1231",
+                  "net_inflow_yi": 5.63512592,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1231.html",
+                  "source_sha256": "8d2329fe42eb52189e175520890a945a00bdb5f423f88fdf0b913904a67c6340",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1231&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "电网设备",
+                  "code": "BK0457",
+                  "net_inflow_yi": -7.75994208,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0457.html",
+                  "source_sha256": "057a4bae12cf3ef025ec3b01925826e6bc87164eb96685cb9e2f4871111df0bc",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0457&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "电网设备",
+                  "code": "BK0457",
+                  "net_inflow_yi": -0.50193936,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0457.html",
+                  "source_sha256": "057a4bae12cf3ef025ec3b01925826e6bc87164eb96685cb9e2f4871111df0bc",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0457&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "电网设备",
+                  "code": "BK0457",
+                  "net_inflow_yi": 9.23833504,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0457.html",
+                  "source_sha256": "057a4bae12cf3ef025ec3b01925826e6bc87164eb96685cb9e2f4871111df0bc",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0457&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "银行Ⅱ",
+                  "code": "BK0475",
+                  "net_inflow_yi": -10.19087616,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0475.html",
+                  "source_sha256": "804b0e9fac297008cda6483d85195d19d88b0c88b6393822c3b4d34706251a1a",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0475&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "银行Ⅱ",
+                  "code": "BK0475",
+                  "net_inflow_yi": 1.78493184,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0475.html",
+                  "source_sha256": "804b0e9fac297008cda6483d85195d19d88b0c88b6393822c3b4d34706251a1a",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0475&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "银行Ⅱ",
+                  "code": "BK0475",
+                  "net_inflow_yi": -35.51185408,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0475.html",
+                  "source_sha256": "804b0e9fac297008cda6483d85195d19d88b0c88b6393822c3b4d34706251a1a",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0475&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "贵金属",
+                  "code": "BK0732",
+                  "net_inflow_yi": -3.38484384,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0732.html",
+                  "source_sha256": "7929ee4310f458b3c95d0feaf4cd4e2e39fc5286aefdea404dd7b8d8c66e679e",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0732&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "贵金属",
+                  "code": "BK0732",
+                  "net_inflow_yi": 12.03133744,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0732.html",
+                  "source_sha256": "7929ee4310f458b3c95d0feaf4cd4e2e39fc5286aefdea404dd7b8d8c66e679e",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0732&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "贵金属",
+                  "code": "BK0732",
+                  "net_inflow_yi": 10.25606656,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0732.html",
+                  "source_sha256": "7929ee4310f458b3c95d0feaf4cd4e2e39fc5286aefdea404dd7b8d8c66e679e",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0732&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                }
+              ],
+              "concept": [
+                {
+                  "date": "2026-11-25",
+                  "industry": "人工智能",
+                  "code": "885728.TI",
+                  "net_inflow_yi": -143.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-25",
+                  "source_sha256": "4f55557cb17419efa8ef88eb9dc84bf4b1c1abeb1c5e615f5c90daf86a12d203",
+                  "source_date": "2026-11-25",
+                  "evidence": "当日明细"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "人形机器人",
+                  "code": "886069.TI",
+                  "net_inflow_yi": -118.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-27",
+                  "source_sha256": "ce004aec8c7c7a6cee98104d77560ff5f18c89c482bb76e07c15dc08e8f67909",
+                  "source_date": "2026-11-27",
+                  "evidence": "展开的每日数据"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "共封装光学(CPO)",
+                  "code": "886033.TI",
+                  "net_inflow_yi": -72.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-26",
+                  "source_sha256": "e898a2c213e2e68670cdf2589e800b316dd383e49e05ed0240625a209727f97b",
+                  "source_date": "2026-11-26",
+                  "evidence": "上一交易日对照值"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "数据中心(AIDC)",
+                  "code": "885887.TI",
+                  "net_inflow_yi": -125.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-25",
+                  "source_sha256": "4f55557cb17419efa8ef88eb9dc84bf4b1c1abeb1c5e615f5c90daf86a12d203",
+                  "source_date": "2026-11-25",
+                  "evidence": "当日明细"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "机器人概念",
+                  "code": "885517.TI",
+                  "net_inflow_yi": -179.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-25",
+                  "source_sha256": "4f55557cb17419efa8ef88eb9dc84bf4b1c1abeb1c5e615f5c90daf86a12d203",
+                  "source_date": "2026-11-25",
+                  "evidence": "当日明细"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "芯片概念",
+                  "code": "885756.TI",
+                  "net_inflow_yi": -253.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-25",
+                  "source_sha256": "4f55557cb17419efa8ef88eb9dc84bf4b1c1abeb1c5e615f5c90daf86a12d203",
+                  "source_date": "2026-11-25",
+                  "evidence": "当日明细"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "人工智能",
+                  "code": "885728.TI",
+                  "net_inflow_yi": -45.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-26",
+                  "source_sha256": "e898a2c213e2e68670cdf2589e800b316dd383e49e05ed0240625a209727f97b",
+                  "source_date": "2026-11-26",
+                  "evidence": "当日明细"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "人形机器人",
+                  "code": "886069.TI",
+                  "net_inflow_yi": -44.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-26",
+                  "source_sha256": "e898a2c213e2e68670cdf2589e800b316dd383e49e05ed0240625a209727f97b",
+                  "source_date": "2026-11-26",
+                  "evidence": "当日明细"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "共封装光学(CPO)",
+                  "code": "886033.TI",
+                  "net_inflow_yi": 47.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-26",
+                  "source_sha256": "e898a2c213e2e68670cdf2589e800b316dd383e49e05ed0240625a209727f97b",
+                  "source_date": "2026-11-26",
+                  "evidence": "当日明细"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "数据中心(AIDC)",
+                  "code": "885887.TI",
+                  "net_inflow_yi": 27.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-26",
+                  "source_sha256": "e898a2c213e2e68670cdf2589e800b316dd383e49e05ed0240625a209727f97b",
+                  "source_date": "2026-11-26",
+                  "evidence": "当日明细"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "机器人概念",
+                  "code": "885517.TI",
+                  "net_inflow_yi": -53.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-26",
+                  "source_sha256": "e898a2c213e2e68670cdf2589e800b316dd383e49e05ed0240625a209727f97b",
+                  "source_date": "2026-11-26",
+                  "evidence": "当日明细"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "芯片概念",
+                  "code": "885756.TI",
+                  "net_inflow_yi": 1.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-27",
+                  "source_sha256": "b764258e72dd2765423a99132dc7e36aae01be70c99265d824539182df08bb13",
+                  "source_date": "2026-11-27",
+                  "evidence": "上一交易日对照值"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "人工智能",
+                  "code": "885728.TI",
+                  "net_inflow_yi": 389.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-27",
+                  "source_sha256": "b764258e72dd2765423a99132dc7e36aae01be70c99265d824539182df08bb13",
+                  "source_date": "2026-11-27",
+                  "evidence": "当日明细"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "人形机器人",
+                  "code": "886069.TI",
+                  "net_inflow_yi": 243.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-27",
+                  "source_sha256": "ce004aec8c7c7a6cee98104d77560ff5f18c89c482bb76e07c15dc08e8f67909",
+                  "source_date": "2026-11-27",
+                  "evidence": "展开的每日数据"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "共封装光学(CPO)",
+                  "code": "886033.TI",
+                  "net_inflow_yi": 399.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-27",
+                  "source_sha256": "b764258e72dd2765423a99132dc7e36aae01be70c99265d824539182df08bb13",
+                  "source_date": "2026-11-27",
+                  "evidence": "当日明细"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "数据中心(AIDC)",
+                  "code": "885887.TI",
+                  "net_inflow_yi": 500.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-27",
+                  "source_sha256": "b764258e72dd2765423a99132dc7e36aae01be70c99265d824539182df08bb13",
+                  "source_date": "2026-11-27",
+                  "evidence": "当日明细"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "机器人概念",
+                  "code": "885517.TI",
+                  "net_inflow_yi": 418.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-27",
+                  "source_sha256": "b764258e72dd2765423a99132dc7e36aae01be70c99265d824539182df08bb13",
+                  "source_date": "2026-11-27",
+                  "evidence": "当日明细"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "芯片概念",
+                  "code": "885756.TI",
+                  "net_inflow_yi": 761.0,
+                  "provider": "Metafunt（同花顺概念板块）",
+                  "source_url": "https://metafunt.com/moneyflow?date=2026-11-27",
+                  "source_sha256": "b764258e72dd2765423a99132dc7e36aae01be70c99265d824539182df08bb13",
+                  "source_date": "2026-11-27",
+                  "evidence": "当日明细"
+                }
+              ],
+              "dates": [
+                "2026-11-25",
+                "2026-11-26",
+                "2026-11-27"
+              ],
+              "concept_expanded": [
+                {
+                  "date": "2026-11-25",
+                  "industry": "人形机器人",
+                  "code": "BK1184",
+                  "net_inflow_yi": -78.82033664,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1184.html",
+                  "source_sha256": "f7418bb1334b0eea5bb4fbcc6e00f25d8a8ea13f867e2d57c1f8dea751dcd221",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1184&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "人形机器人",
+                  "code": "BK1184",
+                  "net_inflow_yi": -9.74721792,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1184.html",
+                  "source_sha256": "f7418bb1334b0eea5bb4fbcc6e00f25d8a8ea13f867e2d57c1f8dea751dcd221",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1184&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "人形机器人",
+                  "code": "BK1184",
+                  "net_inflow_yi": 148.231744,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1184.html",
+                  "source_sha256": "f7418bb1334b0eea5bb4fbcc6e00f25d8a8ea13f867e2d57c1f8dea751dcd221",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1184&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "存储芯片",
+                  "code": "BK1137",
+                  "net_inflow_yi": -116.6889984,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1137.html",
+                  "source_sha256": "8ba49914756f9e99704aae9796b8205bac867166e70472efef01beae51d22fff",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1137&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "存储芯片",
+                  "code": "BK1137",
+                  "net_inflow_yi": -28.17208064,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1137.html",
+                  "source_sha256": "8ba49914756f9e99704aae9796b8205bac867166e70472efef01beae51d22fff",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1137&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "存储芯片",
+                  "code": "BK1137",
+                  "net_inflow_yi": 233.57152,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1137.html",
+                  "source_sha256": "8ba49914756f9e99704aae9796b8205bac867166e70472efef01beae51d22fff",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1137&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "CPO概念",
+                  "code": "BK1128",
+                  "net_inflow_yi": -61.57505792,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1128.html",
+                  "source_sha256": "86488f7abe76a55a50434d166dd287d21ee9adabe97c478ff1dcb3ec6a22a5c1",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1128&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "CPO概念",
+                  "code": "BK1128",
+                  "net_inflow_yi": 64.6729472,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1128.html",
+                  "source_sha256": "86488f7abe76a55a50434d166dd287d21ee9adabe97c478ff1dcb3ec6a22a5c1",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1128&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "CPO概念",
+                  "code": "BK1128",
+                  "net_inflow_yi": 310.69533696,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1128.html",
+                  "source_sha256": "86488f7abe76a55a50434d166dd287d21ee9adabe97c478ff1dcb3ec6a22a5c1",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1128&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "液冷服务器",
+                  "code": "BK1138",
+                  "net_inflow_yi": -51.65803776,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1138.html",
+                  "source_sha256": "ed2383ae8ec699688668b3b57d576ef223dd90c20bd1c8f5f2be2e9ca9719a82",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1138&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "液冷服务器",
+                  "code": "BK1138",
+                  "net_inflow_yi": 11.95403008,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1138.html",
+                  "source_sha256": "ed2383ae8ec699688668b3b57d576ef223dd90c20bd1c8f5f2be2e9ca9719a82",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1138&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "液冷服务器",
+                  "code": "BK1138",
+                  "net_inflow_yi": 133.95744768,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1138.html",
+                  "source_sha256": "ed2383ae8ec699688668b3b57d576ef223dd90c20bd1c8f5f2be2e9ca9719a82",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1138&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "AI应用",
+                  "code": "BK1629",
+                  "net_inflow_yi": -28.25313536,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1629.html",
+                  "source_sha256": "151708ebeece8eb51ac885d9a24233a7809b4448ad974ba8dccd23a22e0a8613",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1629&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "AI应用",
+                  "code": "BK1629",
+                  "net_inflow_yi": -23.478976,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1629.html",
+                  "source_sha256": "151708ebeece8eb51ac885d9a24233a7809b4448ad974ba8dccd23a22e0a8613",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1629&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "AI应用",
+                  "code": "BK1629",
+                  "net_inflow_yi": 102.73141248,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1629.html",
+                  "source_sha256": "151708ebeece8eb51ac885d9a24233a7809b4448ad974ba8dccd23a22e0a8613",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1629&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "商业航天",
+                  "code": "BK0963",
+                  "net_inflow_yi": -44.58430976,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0963.html",
+                  "source_sha256": "76a1557be0b9de1a3eb73d531750c1105ab7fef2bdcc13bd32485e6cd244603e",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0963&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "商业航天",
+                  "code": "BK0963",
+                  "net_inflow_yi": 28.39713536,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0963.html",
+                  "source_sha256": "76a1557be0b9de1a3eb73d531750c1105ab7fef2bdcc13bd32485e6cd244603e",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0963&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "商业航天",
+                  "code": "BK0963",
+                  "net_inflow_yi": 119.60235264,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0963.html",
+                  "source_sha256": "76a1557be0b9de1a3eb73d531750c1105ab7fef2bdcc13bd32485e6cd244603e",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0963&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "机器人概念",
+                  "code": "BK1090",
+                  "net_inflow_yi": -124.08239616,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1090.html",
+                  "source_sha256": "ab18582f06e7add153960e9af38e7966a8879f75d8c4a3014938bb563f62722f",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1090&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "机器人概念",
+                  "code": "BK1090",
+                  "net_inflow_yi": -7.04667904,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1090.html",
+                  "source_sha256": "ab18582f06e7add153960e9af38e7966a8879f75d8c4a3014938bb563f62722f",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1090&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "机器人概念",
+                  "code": "BK1090",
+                  "net_inflow_yi": 246.7252864,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1090.html",
+                  "source_sha256": "ab18582f06e7add153960e9af38e7966a8879f75d8c4a3014938bb563f62722f",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1090&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "减速器",
+                  "code": "BK1100",
+                  "net_inflow_yi": -11.44270832,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1100.html",
+                  "source_sha256": "a3b2c19204557e1974a126301f8a0ce79598660018d504bc232bbb22f073671a",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1100&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "减速器",
+                  "code": "BK1100",
+                  "net_inflow_yi": -1.09566928,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1100.html",
+                  "source_sha256": "a3b2c19204557e1974a126301f8a0ce79598660018d504bc232bbb22f073671a",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1100&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "减速器",
+                  "code": "BK1100",
+                  "net_inflow_yi": 27.09932512,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1100.html",
+                  "source_sha256": "a3b2c19204557e1974a126301f8a0ce79598660018d504bc232bbb22f073671a",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1100&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "机器人执行器",
+                  "code": "BK1145",
+                  "net_inflow_yi": -10.43226736,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1145.html",
+                  "source_sha256": "e89d493b379b2bbf6383559200d28b1fc37abe71e00b214c295a16b569274f05",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1145&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "机器人执行器",
+                  "code": "BK1145",
+                  "net_inflow_yi": -8.90404544,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1145.html",
+                  "source_sha256": "e89d493b379b2bbf6383559200d28b1fc37abe71e00b214c295a16b569274f05",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1145&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "机器人执行器",
+                  "code": "BK1145",
+                  "net_inflow_yi": 16.349372,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1145.html",
+                  "source_sha256": "e89d493b379b2bbf6383559200d28b1fc37abe71e00b214c295a16b569274f05",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1145&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "机器视觉",
+                  "code": "BK0998",
+                  "net_inflow_yi": -18.12266384,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0998.html",
+                  "source_sha256": "53c9f983095a96f3bb3216a9d77664aef1c379f845150d2434559779075e93e9",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0998&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "机器视觉",
+                  "code": "BK0998",
+                  "net_inflow_yi": -5.77306464,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0998.html",
+                  "source_sha256": "53c9f983095a96f3bb3216a9d77664aef1c379f845150d2434559779075e93e9",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0998&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "机器视觉",
+                  "code": "BK0998",
+                  "net_inflow_yi": 25.70420048,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0998.html",
+                  "source_sha256": "53c9f983095a96f3bb3216a9d77664aef1c379f845150d2434559779075e93e9",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0998&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "高带宽内存",
+                  "code": "BK1152",
+                  "net_inflow_yi": -18.03282416,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1152.html",
+                  "source_sha256": "453c1d7485ebd46bed5f5346c92c163da23eb265daa66d63501a120ab83a8866",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1152&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "高带宽内存",
+                  "code": "BK1152",
+                  "net_inflow_yi": -12.95090368,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1152.html",
+                  "source_sha256": "453c1d7485ebd46bed5f5346c92c163da23eb265daa66d63501a120ab83a8866",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1152&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "高带宽内存",
+                  "code": "BK1152",
+                  "net_inflow_yi": 43.47131648,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1152.html",
+                  "source_sha256": "453c1d7485ebd46bed5f5346c92c163da23eb265daa66d63501a120ab83a8866",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1152&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "先进封装",
+                  "code": "BK1101",
+                  "net_inflow_yi": -47.20739328,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1101.html",
+                  "source_sha256": "99a9159d1210ec625f3068e34764267e696f290a4a8b5eff5c768931709815b8",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1101&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "先进封装",
+                  "code": "BK1101",
+                  "net_inflow_yi": 2.81380352,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1101.html",
+                  "source_sha256": "99a9159d1210ec625f3068e34764267e696f290a4a8b5eff5c768931709815b8",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1101&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "先进封装",
+                  "code": "BK1101",
+                  "net_inflow_yi": 145.3205504,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1101.html",
+                  "source_sha256": "99a9159d1210ec625f3068e34764267e696f290a4a8b5eff5c768931709815b8",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1101&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "AI芯片",
+                  "code": "BK1127",
+                  "net_inflow_yi": -16.33161728,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1127.html",
+                  "source_sha256": "8044678ddee44e86ed87c94d65670e51c4be45680a9d35373703cb1409c92bed",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1127&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "AI芯片",
+                  "code": "BK1127",
+                  "net_inflow_yi": 4.92046592,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1127.html",
+                  "source_sha256": "8044678ddee44e86ed87c94d65670e51c4be45680a9d35373703cb1409c92bed",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1127&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "AI芯片",
+                  "code": "BK1127",
+                  "net_inflow_yi": 42.4164352,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1127.html",
+                  "source_sha256": "8044678ddee44e86ed87c94d65670e51c4be45680a9d35373703cb1409c92bed",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1127&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "光刻机",
+                  "code": "BK0884",
+                  "net_inflow_yi": -13.05764384,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0884.html",
+                  "source_sha256": "deceeb2b6041c296fe7c33983027feb7c90c584b88770ff45bf0715e1806b72d",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0884&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "光刻机",
+                  "code": "BK0884",
+                  "net_inflow_yi": -9.3107776,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0884.html",
+                  "source_sha256": "deceeb2b6041c296fe7c33983027feb7c90c584b88770ff45bf0715e1806b72d",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0884&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "光刻机",
+                  "code": "BK0884",
+                  "net_inflow_yi": 35.88157184,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0884.html",
+                  "source_sha256": "deceeb2b6041c296fe7c33983027feb7c90c584b88770ff45bf0715e1806b72d",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0884&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "EDA概念",
+                  "code": "BK0946",
+                  "net_inflow_yi": -1.97636256,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0946.html",
+                  "source_sha256": "77122c7ed64027583b60023c81f1fe11af00d0bc159009b4d8083c795e83eaac",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0946&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "EDA概念",
+                  "code": "BK0946",
+                  "net_inflow_yi": -0.29895344,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0946.html",
+                  "source_sha256": "77122c7ed64027583b60023c81f1fe11af00d0bc159009b4d8083c795e83eaac",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0946&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "EDA概念",
+                  "code": "BK0946",
+                  "net_inflow_yi": 2.70632,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0946.html",
+                  "source_sha256": "77122c7ed64027583b60023c81f1fe11af00d0bc159009b4d8083c795e83eaac",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0946&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "光通信模块",
+                  "code": "BK1136",
+                  "net_inflow_yi": -64.34301184,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1136.html",
+                  "source_sha256": "49ac9bad783c93280ebedf78d468756e8c4f696fd08df3b4c5bda9569dabbf59",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1136&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "光通信模块",
+                  "code": "BK1136",
+                  "net_inflow_yi": 47.22014208,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1136.html",
+                  "source_sha256": "49ac9bad783c93280ebedf78d468756e8c4f696fd08df3b4c5bda9569dabbf59",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1136&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "光通信模块",
+                  "code": "BK1136",
+                  "net_inflow_yi": 258.8974592,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1136.html",
+                  "source_sha256": "49ac9bad783c93280ebedf78d468756e8c4f696fd08df3b4c5bda9569dabbf59",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1136&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "光纤概念",
+                  "code": "BK1660",
+                  "net_inflow_yi": -31.66958336,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1660.html",
+                  "source_sha256": "4837100012e0f6aa07785226f93ab0b3ee3c0bd9893524cecfa7210b6d03c4ba",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1660&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "光纤概念",
+                  "code": "BK1660",
+                  "net_inflow_yi": 16.43939584,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1660.html",
+                  "source_sha256": "4837100012e0f6aa07785226f93ab0b3ee3c0bd9893524cecfa7210b6d03c4ba",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1660&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "光纤概念",
+                  "code": "BK1660",
+                  "net_inflow_yi": 159.54537216,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1660.html",
+                  "source_sha256": "4837100012e0f6aa07785226f93ab0b3ee3c0bd9893524cecfa7210b6d03c4ba",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1660&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "算力租赁",
+                  "code": "BK1792",
+                  "net_inflow_yi": -25.4145208,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1792.html",
+                  "source_sha256": "be8d089800dfb7c5dbe632eccafb7f65a5a793f241e7651292411f7173d10e45",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1792&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "算力租赁",
+                  "code": "BK1792",
+                  "net_inflow_yi": 12.36474496,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1792.html",
+                  "source_sha256": "be8d089800dfb7c5dbe632eccafb7f65a5a793f241e7651292411f7173d10e45",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1792&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "算力租赁",
+                  "code": "BK1792",
+                  "net_inflow_yi": 76.34178304,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1792.html",
+                  "source_sha256": "be8d089800dfb7c5dbe632eccafb7f65a5a793f241e7651292411f7173d10e45",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1792&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "算力概念",
+                  "code": "BK1134",
+                  "net_inflow_yi": -56.06249216,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1134.html",
+                  "source_sha256": "e9b05131ff11572b25522c9e84a5b387e538d1b401dfa4b8857328967fa6004e",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1134&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "算力概念",
+                  "code": "BK1134",
+                  "net_inflow_yi": 41.30301952,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1134.html",
+                  "source_sha256": "e9b05131ff11572b25522c9e84a5b387e538d1b401dfa4b8857328967fa6004e",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1134&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "算力概念",
+                  "code": "BK1134",
+                  "net_inflow_yi": 250.01047296,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1134.html",
+                  "source_sha256": "e9b05131ff11572b25522c9e84a5b387e538d1b401dfa4b8857328967fa6004e",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1134&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "AI智能体",
+                  "code": "BK0809",
+                  "net_inflow_yi": -21.2677624,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0809.html",
+                  "source_sha256": "7d1ece711515a89f6c523e225e65d0c714a79859e211b5a952dc9b90f5020a03",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0809&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "AI智能体",
+                  "code": "BK0809",
+                  "net_inflow_yi": -14.75084928,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0809.html",
+                  "source_sha256": "7d1ece711515a89f6c523e225e65d0c714a79859e211b5a952dc9b90f5020a03",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0809&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "AI智能体",
+                  "code": "BK0809",
+                  "net_inflow_yi": 48.3986176,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0809.html",
+                  "source_sha256": "7d1ece711515a89f6c523e225e65d0c714a79859e211b5a952dc9b90f5020a03",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0809&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "AI视频",
+                  "code": "BK1761",
+                  "net_inflow_yi": -10.40436432,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1761.html",
+                  "source_sha256": "2df9c46f2f77e7eafd7d3f64e63f3bef2c7881d0ea2876ff3045a34ff30f42be",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1761&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "AI视频",
+                  "code": "BK1761",
+                  "net_inflow_yi": -3.91001504,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1761.html",
+                  "source_sha256": "2df9c46f2f77e7eafd7d3f64e63f3bef2c7881d0ea2876ff3045a34ff30f42be",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1761&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "AI视频",
+                  "code": "BK1761",
+                  "net_inflow_yi": 12.26593008,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1761.html",
+                  "source_sha256": "2df9c46f2f77e7eafd7d3f64e63f3bef2c7881d0ea2876ff3045a34ff30f42be",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1761&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "AIGC概念",
+                  "code": "BK1111",
+                  "net_inflow_yi": -21.3844656,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1111.html",
+                  "source_sha256": "aef14e3049d41dcbf2f177351a9244c0cd1092e4dbd26936d156b3aa80743c72",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1111&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "AIGC概念",
+                  "code": "BK1111",
+                  "net_inflow_yi": -10.90278752,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1111.html",
+                  "source_sha256": "aef14e3049d41dcbf2f177351a9244c0cd1092e4dbd26936d156b3aa80743c72",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1111&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "AIGC概念",
+                  "code": "BK1111",
+                  "net_inflow_yi": 55.12745984,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK1111.html",
+                  "source_sha256": "aef14e3049d41dcbf2f177351a9244c0cd1092e4dbd26936d156b3aa80743c72",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK1111&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-25",
+                  "industry": "卫星互联网",
+                  "code": "BK0921",
+                  "net_inflow_yi": -18.57049936,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0921.html",
+                  "source_sha256": "67fac45613e6259e9ea09721e507e4a4c98dcb2bc778a9d6951ee9f5afa155e0",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0921&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-26",
+                  "industry": "卫星互联网",
+                  "code": "BK0921",
+                  "net_inflow_yi": 12.65804976,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0921.html",
+                  "source_sha256": "67fac45613e6259e9ea09721e507e4a4c98dcb2bc778a9d6951ee9f5afa155e0",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0921&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                },
+                {
+                  "date": "2026-11-27",
+                  "industry": "卫星互联网",
+                  "code": "BK0921",
+                  "net_inflow_yi": 48.75304192,
+                  "provider": "东方财富",
+                  "source_url": "https://data.eastmoney.com/bkzj/BK0921.html",
+                  "source_sha256": "67fac45613e6259e9ea09721e507e4a4c98dcb2bc778a9d6951ee9f5afa155e0",
+                  "endpoint": "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get?secid=90.BK0921&klt=101&lmt=60&fields1=f1,f2,f3,f7&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63,f64,f65"
+                }
+              ]
+            },
+            "sector_flow_coverage": {
+              "status": "collected",
+              "complete_series": {
+                "secondary": 19,
+                "concept_expanded": 23,
+                "concept": 0
+              },
+              "gaps": {}
+            }
           },
           "markdown_sha256": "7fa779b29074cbd89b23f4b5c5bba660cc62f1aae0e7001e1f654a3a6274c3cc"
         },
