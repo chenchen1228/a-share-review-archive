@@ -2,9 +2,9 @@
   "version": 1,
   "source": "https://a-share-review-archive.chen4002812.chatgpt.site",
   "artifactId": "dashboard:d8650926-9515-42c6-a507-4c9979168165",
-  "sourceHtmlSha256": "6efb297f1807ac0a93429a7a709f06cb898e19976084db0ecb2588d72fc64067",
-  "snapshotSha256": "ca1f697cdf98e11f3c40c0c497f61e28365ae574ab195c3a0326b1c9220a215a",
-  "generatedAt": "2026-11-30T08:32:32+08:00",
+  "sourceHtmlSha256": "9fd8080921a620663183448dd0a00a1f9eddf0c9e40860d7c2888467671f47ae",
+  "snapshotSha256": "f8018eeb5d0cbc1d76fb2ca1bc74cf649245fbcbf20f1a38b1bddd32685e3c0d",
+  "generatedAt": "2026-12-01T08:32:57+08:00",
   "reportDates": [
     "2026-10-09",
     "2026-10-12",
@@ -41,9 +41,10 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-30"
   ],
   "queryCount": 6,
-  "rowCount": 4008,
-  "mirrorHtmlSha256": "57e417d496eee543df201e8a854e07cf0dee076307e44b49793111757cfaf29e"
+  "rowCount": 4088,
+  "mirrorHtmlSha256": "886bec6c17233d713ff73828bd9d4c7feb162c02dd9d1f6af4cdfd8bd9541911"
 }
