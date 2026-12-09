@@ -48,6 +48,39 @@ def count_rows(snapshot: dict) -> int:
     )
 
 
+def validate_report_visuals(report: dict) -> None:
+    date = report.get("review_date", "?")
+    v = report.get("visuals")
+    if not isinstance(v, dict):
+        return
+    wt = v.get("wave_trend")
+    if wt is not None:
+        if not isinstance(wt, dict):
+            raise ValueError(f"{date}: visuals.wave_trend must be an object")
+        frames = wt.get("frames")
+        if not isinstance(frames, list) or not frames:
+            raise ValueError(f"{date}: visuals.wave_trend.frames must be a non-empty list")
+        if not isinstance(wt.get("phases"), list):
+            raise ValueError(f"{date}: visuals.wave_trend.phases must be a list")
+        if not isinstance(wt.get("key_levels"), list):
+            raise ValueError(f"{date}: visuals.wave_trend.key_levels must be a list")
+    sm = v.get("supplemental_market")
+    if isinstance(sm, dict):
+        ty = sm.get("treasury_yields")
+        if isinstance(ty, dict) and ty.get("cards"):
+            if not isinstance(ty.get("history"), list):
+                raise ValueError(f"{date}: visuals.supplemental_market.treasury_yields.history must be a list")
+            if not isinstance(ty.get("conclusion"), dict):
+                raise ValueError(f"{date}: visuals.supplemental_market.treasury_yields.conclusion must be an object")
+            if not isinstance(ty.get("source"), dict) or not ty["source"].get("url"):
+                raise ValueError(f"{date}: visuals.supplemental_market.treasury_yields.source.url is required")
+    oi = v.get("opening_impact")
+    if isinstance(oi, dict):
+        for field in ("drivers", "scenarios", "timeline"):
+            if field in oi and not isinstance(oi[field], list):
+                raise ValueError(f"{date}: visuals.opening_impact.{field} must be a list")
+
+
 def validate_docs(docs_dir: Path) -> dict:
     snap_path = docs_dir / "snapshot.json"
     html_path = docs_dir / "index.html"
@@ -91,6 +124,8 @@ def merge_packet(docs_dir: Path, packet: dict, allow_replace: bool = True) -> di
             raise ValueError(f"packet.queries.{qid} must be a list")
         if qid == "reports" and len(rows) != 1:
             raise ValueError("packet.queries.reports must contain exactly 1 row for review_date")
+        if qid == "reports":
+            validate_report_visuals(rows[0])
         if qid == "indicator_table" and len(rows) != 14:
             raise ValueError("packet.queries.indicator_table must contain 14 indicator rows")
         for row in rows:
@@ -121,6 +156,9 @@ def merge_packet(docs_dir: Path, packet: dict, allow_replace: bool = True) -> di
         q_obj = snapshot["queries"][qid]
         existing = [r for r in q_obj.get("rows", []) if r.get("review_date") != review_date]
         existing.extend(queries_payload[qid])
+        if qid == "reports":
+            existing.sort(key=lambda r: str(r.get("review_date") or ""), reverse=True)
+            q_obj["executedAt"] = now_iso
         q_obj["rows"] = existing
 
     # Ensure no historical date was dropped
@@ -132,6 +170,7 @@ def merge_packet(docs_dir: Path, packet: dict, allow_replace: bool = True) -> di
     # Keep default filter date aligned with latest review_date if filters exist
     for flt in snapshot.get("filters", []):
         if isinstance(flt, dict) and flt.get("id") == "review_date":
+            flt["default"] = new_dates[-1]
             flt["defaultValue"] = new_dates[-1]
 
     # Serialize snapshot (escape </script> defensively for inline HTML embedding)
